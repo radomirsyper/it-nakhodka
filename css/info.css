@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.verh{
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    height: 215px;
+    font-size: 100px;
+    background-image: url("pics/back.png");
+    background-size: cover; 
+   
+}
+.verh img{
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    height: 215px;
+    font-size: 100px;
+    background-size: cover; 
+}
+button{
+    height: 90px; 
+    width: 250px;
+    margin-top: 75px;
+    font-size: 30px;
+    background-size: 0px;
+    border-radius: 10px;
+    background-color: rgb(199, 63, 63);
+    color: white;
+    padding: 10px;
+}
+
+.low{
+    width: 99.43vw;
+    height: 20px;
+    display: flex;
+    justify-content: left;
+    background-color: red;
+}
+.ad{
+    display: flex;
+    justify-content: center;
+}
+.foot{
+    width: 99.43vw;
+    height: 20px;
+    display: flex;
+    justify-content: left;
+    background-color: red;
+    margin-top: auto
+}
+.foot2{
+    width: 99.43vw;
+    height: 140px;
+    display: flex;
+    justify-content: left;
+    background-color: #161616;
+    margin-top: auto
+}
+.info{
+    font-size: 40px;
+    /* width: 2000px; */
+    display: flex;
+    text-align: center;
+    /* margin-top: 100px; */
+    /* margin-bottom: 100px; */
+}
+.infop{
+    height: 535px;
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+    
+}
